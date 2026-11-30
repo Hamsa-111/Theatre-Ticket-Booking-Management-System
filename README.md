@@ -95,3 +95,8 @@ Base URL: `/api/v1/theatre-bookings`
 - The API returns JSON.
 - The frontend is served by Spring Boot from `src/main/resources/static/index.html`. Styling is in `static/css/style.css` and behavior/navigation/API calls are in `static/js/app.js`. The interface has separate Home, New Booking, Bookings and Reports screens with Back to Home navigation.
 - If port 8080 is already in use, change `server.port` in `application.properties`.
+
+https://github.com/Hamsa-111/Theatre-Ticket-Booking-Management-System/blob/master/1.png
+https://github.com/Hamsa-111/Theatre-Ticket-Booking-Management-System/blob/master/2.png
+https://github.com/Hamsa-111/Theatre-Ticket-Booking-Management-System/blob/master/3.png
+https://github.com/Hamsa-111/Theatre-Ticket-Booking-Management-System/blob/master/4.png
