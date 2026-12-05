@@ -56,9 +56,6 @@ Base URL: `/api/v1/theatre-bookings`
 - JavaScript `fetch()` connects the frontend with the backend REST API.
 - Bootstrap provides responsive styling.
 
-## Output
-
-<img width="1906" height="798" alt="Theatre Ticket Booking Management System" src="https://theatre-ticket-booking-management-system.onrender.com/" />
 
 ## Local Host Link
 
@@ -68,6 +65,7 @@ http://localhost:8080/
 
 
 
+## Output
 
 
 <img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/73b2feea-2b68-4cf9-8beb-5b3c6a1d4055" />
